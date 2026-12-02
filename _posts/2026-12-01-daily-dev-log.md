@@ -40,3 +40,53 @@ Production promotion, broader appointment variants and a claim of a completed pa
 <!-- plan-unit-ids: selection-91fb54bfe565db0f720d3f463495c31accca389701026bad8c1fe245539149ca -->
 <!-- SECTION: DAILY-PLAN END -->
 
+
+<!-- SECTION: ACCOMPLISHED START -->
+<!-- publication-digest: cf1757cdd1d41353c3d11a8af91c7192a26005c016d110017ca16f01a17a744f -->
+<!-- publication-revision: e45f82e05505428e870040bc354c3288 -->
+<!-- accomplished-generated: 2026-12-02T13:45:57.308212+00:00 -->
+
+## Update for 2026-12-01
+
+Evidence captured on 2026-12-02 for this retrospective.
+
+### What changed against the plan
+
+Yesterday’s published plan put the two-business appointment evidence first, with paid publication and the migration rehearsal as separate follow-through. The December 1 records show a rehearsal attempt that stopped before the migration work, a new resumable release command, and customer-data work reaching develop. They do not supply a completed two-business appointment receipt. This retrospective groups the completed Pacific day’s activity across the product and development-tooling repositories, so stacked checkpoints, promotions and follow-up fixes are not counted as separate delivered products.
+
+### Rehearsal progress and the recovery boundary
+
+The rehearsal preparation moved through concrete repairs: the candidate builder was aligned with the webserver recipe, the deployment branch was promoted from a reviewed develop snapshot, and the baseline capture gained its missing time budget and support for the observed backing-volume metadata. A read-only space-measurement command also needed an explicit supported path. These changes removed specific preparation failures and produced a new admission record. They are useful progress toward a migration rehearsal, while source promotion and admission remain different from applying migrations.
+
+The later rehearsal attempt claimed its admission and then stopped when it could not acquire the required isolation. The recovery decision records that the reported failure came before the copy and migration steps. It also records subsequent operator checks; this report has not repeated those checks. Merging that decision resolved the recorded attempt and claim, but did not clear the guest interlock or authorize another rehearsal. The outstanding qualification, fresh run records and specific owner approval remain the boundary for any next attempt. This is a failure with a documented recovery decision, not a successful rehearsal.
+
+### A resumable release workflow
+
+I replaced some of the manual release handoffs with a resumable operator workflow. The image-release command retains each step’s evidence and stops for the existing signature, admission merge and release decision. Its recovery follow-up binds an interrupted release to the exact recorded attempt and reconciles a verified terminal result instead of issuing release again. The configuration flow then added review of the proposed changes and the subsequent configuration-pin update. The records include focused tests of those paths. The command’s implementation is the result here; a first real operator run is a separate event, and the rehearsal flow remains a later slice.
+
+### Customer-data integration and recovery
+
+The customer-data sequence crossed an important integration boundary: the native Admin CDP stack was merged into develop. The combined work covers contact detail, history and lineage, merge review, navigation and recovery from an accepted CRM operation whose response was lost. The owner retains uncertain dispatch for reconciliation and can use the original completed receipt to repair local mapping without another provider call. Follow-up review reconciled the source histories and scoped frontend lint. This advances beyond yesterday’s feature-branch-only account, while serving and staging acceptance remain open.
+
+That sequence also tightened the behavior around shared contact data. A contact that is already the canonical target for other contacts cannot simply become an intermediate duplicate, and a refused save must not leave provenance committed on its own. Duplicate diagnostics now group within the owning business rather than combining unrelated accounts that happen to share an address. The records retain native-database and contention checks for these changes. Those checks explain the stronger development contract; they do not establish a new production migration or live-data repair.
+
+### Further native admin candidates
+
+Recorded Agent Ecology, Transfer Impact and Provider Health also gained native-layout candidates. Their qualification addressed owner-backed reads, recovery, accessible evidence tables and narrow-screen presentation, including keyboard-scrolling and focus behavior. These are useful steps toward bringing existing workspaces into the canonical admin layout. The records identify them as unregistered candidates on their named feature branches, with existing serving ownership retained. Their tests and browser fixtures therefore belong in the account of progress without becoming a claim that all three surfaces are deployed.
+
+### Appointment authority and acceptance policy
+
+The development-only appointment-cancellation work gained qualification for consent withdrawal and failures around commit. After the dependency update, the bounded caller population was rerun with the current dependency set. That is stronger evidence than carrying the old lockfile’s result forward, but the refreshed packet still lacks recorded fresh scoped static-analysis and formatting outcomes for the selected PHP changes. The public mutation release and wider launch remain open. I’m retaining both the successful bounded rerun and its remaining validation gap.
+
+Two acceptance policies were clarified in documentation. Queue tenant enforcement now uses coverage-based staging acceptance rather than a fixed production calendar wait, with later production observation kept separate. Another recorded decision allows one truthful accountable human for a narrowly defined acceptance case while still requiring independent technical completeness evidence. Neither documentation change enables a flag, runs jobs, activates an exception or credits an installed acceptance case. The changes make the requirements more relevant to the current environment without substituting wording for execution evidence.
+
+### Recovery evidence and tooling limits
+
+The offline recovery work added both a refusal of a substituted database identity and a fixture-authorized promotion with read-only reconciliation. The installed-generation closure map then made the remaining owner and enforcement gates explicit. These are bounded evidence and planning results, not an installed failover owner or complete application continuity. In the development orchestrator, default-profile acceptance remained incomplete: five promoted gates passed on the clean direct run, while fifteen target controls were not run under the existing resource guards and neither Dagger session started an engine.
+
+### Preparation and maintenance
+
+The browser-agent work gained an offline disposable-guest preparation command, not a repaired native browser run. Monitoring extraction into a dedicated repository was planned without moving operational sources, and the possible future framework assessment was deferred until after launch. Dependency maintenance updated the PHP and frontend groups and CI tooling; a discovery-worker change completed a type annotation without changing runtime behavior. The redundant fixture-admin repair was reconciled with the fix already on develop, and the promotion drift check was narrowed to work since the last promotion. These changes are preparation and maintenance, not another set of delivered customer workflows.
+
+<!-- accomplished-unit-ids: selection-ebfaadbbeab3976c0117bf3ca1fb3d8ca975b03b070c6776c24c18ccc53940ca -->
+<!-- SECTION: ACCOMPLISHED END -->
