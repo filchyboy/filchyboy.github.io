@@ -38,3 +38,37 @@ I would keep native admin serving activation, installed one-human authority, wid
 <!-- plan-unit-ids: selection-b245a1cbb42db42dfe0889758ddd445e9a7ce4c21175384e01d112e3b1ef88d6 -->
 <!-- SECTION: DAILY-PLAN END -->
 
+
+<!-- SECTION: ACCOMPLISHED START -->
+<!-- publication-digest: c79f3e6c4a4443918f8ac5996a837c6b34d6e743c39e7a6b82fa85b87d40bfbf -->
+<!-- publication-revision: 7789a9c806974f159a0c80494a57c02d -->
+<!-- accomplished-generated: 2026-12-05T15:24:35.001179+00:00 -->
+
+## Update for 2026-12-04
+
+Evidence captured on 2026-12-05 for this retrospective.
+
+This retrospective was prepared on December 5 during manual reporting recovery. I compared it with the verified December 4 public plan and reviewed the complete scoped prior Pacific day's PR activity: 28 merged events in the product repository, no closed-without-merge events, and no events returned by the separate orchestrator query. Those counts describe the queried repositories, not every possible source of work.
+
+### Rehearsal progress and its limits
+
+The earlier prepared qualification became a passing live-service window. The fifth rehearsal then reached further than previous attempts: it copied the live data, verified it unchanged at that step, restarted the live stack and started scratch services on the copies. It stopped during restore preparation when a scratch service's shutdown write failed attribution. The resulting recovery decision kept restart checks and a fresh live-data proof separate from permission to rerun. This was progress through copying, not a completed migration rehearsal.
+
+The subsequent controls were expanded to cover a scratch service's lifecycle as well as live services. Intermediate runs exposed process-executable tracking, volume-watch retirement and a startup-writer case. Their repairs and refusal records form one sequence, rather than separate delivered features. The later broader window passed every step, exercised both startup and shutdown attribution and the volume-delete repair, and recorded the guest restored. Its scope is still the recorded live cycle and scratch Redis cycle; scratch MySQL and a fresh audit rotation under the new broker were not exercised.
+
+The period also recorded earlier leftover cleanup and the reviewed removal of the fifth attempt's leftovers. The latter record explicitly lacks the executed program's hash readback, so its reported removal outcome does not establish that missing identity evidence. A new runbook and owner-signed admission prepare the sixth attempt; the admission still requires the remaining plan, grant, serving check and explicit run approval. The selected records do not establish that the sixth attempt completed. Against yesterday's plan, the stronger qualification is now real, while the joined appointment acceptance remains missing.
+
+### Temporary identities and source qualification
+
+Reviewed Synthetic Scenario Studio groups replaced the Marketplace test's final fixed-account dependency, and a new multi-tenant persona profile supplies an expiring hierarchy with owner and member roles. Core-administrator configuration tests were repaired to exercise their current helper owner, and an uncalled agent-credential fixture was removed. The combined pending identity slices received local integration validation across their affected tests and quality gates. Those are source and bounded qualification results, not installed identity migration or complete coverage evidence.
+
+The staging census research made the remaining access decision concrete. The documented host and guest were reachable, but no admitted read-only database census route was established for the accessible operator. No installed identity was queried or classified by that work. Retained-row decisions therefore remain open even though the fixture and seeder paths advanced.
+
+### Reporting interruption and preserved scope
+
+Yesterday's bulk worktree cleanup reduced the inventory from 802 to 88 and retained its classification and removal logs. Its forced-removal pass used commit ancestry without checking dirty state. This reporting checkout was on the removal list despite containing uncommitted runtime files and private evidence. The consequence was visible in this morning's failed worker: the expected source checkout and today's capture were unavailable.
+
+Recovery has restored the original branch, the unchanged 40-entry tracker, all 22 planning artifact files and runtime code from recorded edits. The capture job has now completed successfully. Some historical ignored scratch files have not been recovered. I am publishing this update as an explicitly requested manual recovery. It supplies no successful automatic-upload, hosted-brief or vault-archive receipt, and it does not clear cutover or archival. Exact tracker mapping for the broader identity and infrastructure changes remains unresolved in this report.
+
+<!-- accomplished-unit-ids: selection-c3f172f50b96d41bc256d2e194701fea4ce4f8716f5131ae924ef4499d82586f -->
+<!-- SECTION: ACCOMPLISHED END -->
