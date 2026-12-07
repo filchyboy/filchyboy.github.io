@@ -38,3 +38,53 @@ I would leave an eighth rehearsal and broader launch claims outside this plan's 
 <!-- plan-unit-ids: selection-43320b00a03873beda93e717bb454c9aaf3b191f59e0082e489ee02179f61fae -->
 <!-- SECTION: DAILY-PLAN END -->
 
+
+<!-- SECTION: ACCOMPLISHED START -->
+<!-- publication-digest: ef5e3aa3c18afe4461fa5e214051004b0ef5ef22ca672c4b4674e7dffd99e351 -->
+<!-- publication-revision: f7ca3f6143f64571a960b351b98c9883 -->
+<!-- accomplished-generated: 2026-12-07T13:43:50.746017+00:00 -->
+
+## Update for 2026-12-06
+
+Evidence captured on 2026-12-07 for this retrospective.
+
+I compared this retrospective with the verified December 6 public plan and reviewed the captured prior Pacific day's activity across the product and orchestrator repositories: 58 merged events and one closed-without-merge event. The orchestrator query returned none. Several merges were into feature branches, so the count is not a count of independent releases or changes all present on develop. I checked integration separately and kept the source records' operating times distinct from their merge dates.
+
+### Appointment preparation and bounded acceptance
+
+Appointment development preparation gained a qualified signed-agent path for one customer-consented hold and source-priced quote, followed by the existing private payment and recovery flow. The record binds independent agent identity, affirmative preparation consent, merchant delegation and exact human review. Its source/image-qualified tests are substantial, but registration remains local/testing, native projection stays disabled and production is excluded. A later prepared-read journey and registered-customer resolver add proof that the preparation grant cannot authorize a later checkout read. The resolver does not itself enable registered preparation or cancellation.
+
+Two narrower acceptance records also matter. The owner accepted the pinned local Redis throttling repair and its exact red/green evidence; the wider A02 task and its execution holds remain open. Separately, TV705 closed integrated development applicant acceptance after browser, Laravel HTTP, native MySQL and frontend checks while preserving its original archive. That is applicant-flow acceptance, not appointment acceptance or a platform-wide launch. These records give the progress account more substance than merged code alone without borrowing their acceptance for another outcome.
+
+### Rehearsal release and operating limits
+
+The rehearsal release work moved from a count-based proposal to interfaces matched and bound to the holder's accepted operations. A read-only guest observation supported the design change, and the first release-control window still held because a timer appeared in the inventory. The subsequent r16 window passed its gates and qualified the recorded broker for failed-safe release with the holder's objects left in place. Its timer gate and unit-test-only worker-credit residual remain part of that qualification. It did not convert every broader writer path into an admitted one.
+
+The first rehearsal job was then changed from pretend migration execution to a read-only migration-status query under the same broker. The eighth attempt passed its preparation checks but the status job failed because its containers received no database settings. This time the run ended failed\_safe and restored: the broker reopened, the claim settled, the interlock cleared, the scheduler restarted and the local safety gate passed. That is a real improvement over the seventh attempt's recovery-required release, while still falling short of a completed migration rehearsal.
+
+The ensuing source repair supplies only the approved database settings to the migration job and improves bounded diagnostics without exporting their values. The eighth attempt's leftovers were removed under the reviewed procedure, with no objects remaining. A fresh admission followed for the ninth attempt. Its later removal proposal identifies another failed-safe result and remaining objects, but the selected sources do not supply a full ninth operating record or a completed ninth removal. I retain that limit rather than inventing the failed command, a successful migration or an empty guest.
+
+### Publication source and installed admission
+
+Scheme publication gained a guarded request panel and an auditor-only lookup for a saved request after a response is lost. The lookup is read-only historical evidence: it never retries publication or proves provisioner settlement. Its first merge landed on a feature branch after the parent had already reached develop; a later follow-up carried the exact packet onto develop. The steward guide and one-human handoff were updated to match the source behavior and the separately admitted policy, rather than continuing to describe atomic publication as unavailable.
+
+Native MySQL storage proof now checks rollback after each of the four inserts and what an independent reader can see before and after commit. A distinct-session fixture exercises contention, lost replies and exact receipt recovery across separate request workers. Current-policy projection and pinned technical verification identity further tighten the source contract. These are bounded storage, fixture and identity results; they do not create an installed publication provider or make an unknown commit outcome safely retryable by assumption.
+
+The P03 handoff makes the remaining installation gap explicit. Its coverage comparison and assigned follow-ups leave all nine writer paths on hold; the broker map reuses only the effects and identities actually observed. Deployment's selected-generation packet records no selected enrollment or installed P03 trust chain. A feature-branch preflight component now validates selected installation inputs, but it has no default signer, installed registry, listener or admission registration. Source existence and a prepared packet are progress, while the independent installation authority is still missing.
+
+### Admin and native browser readiness
+
+Admin work qualified retained Laravel surfaces rather than replacing their domain owners: Marketing, Email and Location Analytics, Forecasting and its recovery controls received source and bounded browser/native-fixture work, with repairs to contrast, reflow and refused-owner handling. Later Forecast archive, Scenario and enforcement packets also advanced within the branch chain. The current ancestry check distinguishes those feature-branch packets from work present on develop; their merge events do not prove that every tested screen is integrated or deployed. Draft-era wording in a merged PR is not a current integration verdict.
+
+The native browser stream joined launch coordination and private enrollment with stronger native observations, a fixed helper entry and parent/input checkpoints. It retains explicit limits: matching exported process data is not full launch provenance, model positives are not joined root/guest success, and unprivileged refusal does not qualify a privileged installation. No default native runtime route or new acquisition, provisioning or execution approval follows from these source changes.
+
+### Retained evidence and other repairs
+
+Sitemap evidence gained an installation-level retained-row immutability guard, after the prior qualifier had admitted mutable evidence. A separate native queue checkpoint used two actual encrypted-message consumers for one original operation: unchanged source produced one retained revision, pointer and verified event, while source drift made both messages terminal-stale without activation. That closes a specific concurrent-consumer gap; it is not a new maximum-resource proof, replacement of all earlier units or a deployment claim.
+
+Ticket creation now checks that persistence succeeded and that the reserved account remains the creation account, rolling back the ticket and number reservation on veto or context drift. Its record includes native red/green and contention checks rather than a changed public task contract. The security assessment narrowed the applicability of the day's digest and retained the need for actual operated-host inventory; it added no speculative service incident or package patch. The one closed, unmerged cleanup-reporting proposal is not counted here as a delivered repair.
+
+Against yesterday's plan, the release qualification is now available, restoration has been observed on a failed rehearsal and appointment preparation has concrete new development evidence. The remaining appointment and buyer proof still need their own admitted observations. I leave broader tracker mappings unresolved where no exact source-owned entry was verified, and preserve the distinction among implementation, integration, bounded tests, installed admission and acceptance.
+
+<!-- accomplished-unit-ids: selection-ef2494bc96ce0eb27efd3a3eda7345ccd063cfff4e7d55a009ff33b7ba8740e5 -->
+<!-- SECTION: ACCOMPLISHED END -->
