@@ -38,3 +38,41 @@ I would leave public appointment release and full journey acceptance outside tod
 <!-- plan-unit-ids: selection-8e0db885921e7ccd8824cf7114df24ac6adf938b98639b81114023ea2b58bbce -->
 <!-- SECTION: DAILY-PLAN END -->
 
+
+<!-- SECTION: ACCOMPLISHED START -->
+<!-- publication-digest: 99e667212855ab57289c7e3a2103f403b9316f70e72f72933b91c856d300e9df -->
+<!-- publication-revision: 4abe321387064d1bb26b4264c1a2270f -->
+<!-- accomplished-generated: 2026-12-12T16:22:37.346867+00:00 -->
+
+## Update for 2026-12-11
+
+Evidence captured on 2026-12-12 for this retrospective.
+
+This retrospective was recovered after the morning window from fresh evidence captured on December 12. I compared it with the verified December 11 public plan and reviewed the full captured prior Pacific day's activity in the product and orchestrator repositories: 24 merged events and no closed, unmerged events. The orchestrator query returned none. The central advance is observed owner sign-in and a bounded two-account isolation pass. Transactional email configuration is the next documented booking dependency; release preparation and wider Admin source qualification retain their separate limits.
+
+### Owner sign-in and bounded isolation
+
+The claimed-owner sign-in initially failed at the ordinary login page because the page did not name the owner's account, although the backend tests supplied it directly. The repair carries a validated account selection through the page while retaining the existing login eligibility checks. Exact promotion and admission preceded the later operating record: owner-b completed claim, sign-in and forced authenticator setup and reached its own dashboard. That answers part of the prior plan with actual deployed observation rather than a passing feature test alone.
+
+The first pair still had a spent claim for owner-a. A later record retains the retirement cut-off and records both owners signing in on a fresh pair. The first isolation probe then passed all six steps in both directions: cross-account form-definition reads and updates were concealed, foreign account claims were refused, responses disclosed no other record and each owner's own read remained available. The receipt expressly excludes Appointment records and public pages. A second booking-link probe was drafted, but its draft is not a completed observation and the broader isolation item remains open.
+
+### Booking email and release evidence
+
+Booking verification needs the owner's own active transactional email service; an absent service returns an unavailable outcome rather than using a platform fallback. The new owner settings page provides scoped read, versioned save and a test send through booking's ordinary delivery path. Stored tokens are not returned by the API. Focused backend and frontend checks are recorded, with existing warnings and unrelated baseline failures retained. A successful actual test send would be evidence for that delivery path, not proof of an entire booked appointment.
+
+The email change was backported onto the running staging line to avoid carrying unrelated develop changes and migrations. An exact promotion and signed release admission followed. These are concrete candidate and authority records; the captured set does not include a final deployed email-settings receipt or an owner test-send result. The promotion's back-merge is grouped with that preparation rather than counted as another release. Separately, the publishing route tests were repaired to create their rows in tenant context, obtain publication admission and use an acceptable host; that is test-fixture qualification, not a new public publishing deployment.
+
+### Independent Admin qualification
+
+Admin recovery work distinguishes cached lazy-import failures, which require an explicit document reload, from ordinary render errors that can retry locally. The lint-reporting checkpoint makes incomplete or failed report generation visible and repairs focused control accessibility. Later integrated related tests pass, while the earlier broad accessibility baseline and manual or installed acceptance are not retroactively marked successful. Neither a test-presence percentage nor overlapping accessibility cohorts establishes whole-platform WCAG compliance.
+
+Retained Search now supplies its intended route section and native context before exposing private content, with responsive table and contrast repairs. Security replaces fabricated telemetry and ineffective configuration acknowledgments with scoped observations and truthful disabled references. Session observations preserve availability: unknown remains unavailable rather than becoming a measured zero. Audit context is refreshed across actor, account and role changes, and restored authority requires a fresh document after retirement. These checkpoints have bounded source/local qualification; they are not evidence that every installed surface or domain command has been accepted.
+
+Security workspace context was extended to configuration and access control, and native Logging uses canonical cookie/CSRF HTTP transport. The unqualified legacy native socket is refused, so native owner-backed realtime remains a gap rather than a claimed feature. Logging request ownership now aborts mounted transports and retires stale callbacks, diagnostics and follow-up reads on disposal, including effect replay. Aborting the client does not roll back an already dispatched server command. The latest replay retains focused test evidence but does not claim a fresh full build or current browser acceptance for that replay.
+
+### Source and maintenance controls
+
+Selected-installation source now independently verifies that enrollment retirement occurred before any participating change writer runs, and rechecks its gate and deadline afterward. The focused host controls pass; installed writer exclusion, protected current providers and native acceptance remain separate. Retained email handoff maintenance also clears its recorded Python lint findings while preserving custody behavior, with 37 model-backed tests and no native execution. These independent repairs improve source controls without supplying the appointment's missing booking or provider evidence.
+
+<!-- accomplished-unit-ids: selection-66f481c73c3a217bf52ae55d1f1edd4c8c16ef22ad6fe30617d3242cbb2f20d2 -->
+<!-- SECTION: ACCOMPLISHED END -->
