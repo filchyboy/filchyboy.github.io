@@ -38,3 +38,27 @@ I would leave public launch and full journey acceptance open until the applicabl
 <!-- plan-unit-ids: selection-51ddc11193aba4c39522b1b2ca2dce8be3028a3092c7a9525f983198fe7cece5 -->
 <!-- SECTION: DAILY-PLAN END -->
 
+
+<!-- SECTION: ACCOMPLISHED START -->
+<!-- publication-digest: 28d9a3d7d3ef19ffc1f4d8a5216ca3b73261022977b564abf7933d13d95aab94 -->
+<!-- publication-revision: d585cd9443334527b5c29894ff09a487 -->
+<!-- accomplished-generated: 2026-12-13T16:21:22.101412+00:00 -->
+
+## Update for 2026-12-12
+
+Evidence captured on 2026-12-13 for this retrospective.
+
+Reconstructed December 13 from December 12 Pacific-time records.
+
+The December 12 review found 89 merged pull requests and three closed without merge across the two repositories checked. Of the merges, 76 went into the main development branch. That is a measure of activity, not a count of shipped features: several PRs were checkpoints for the same work.
+
+Appointments. We verified what the earlier email-settings release actually put on staging and strengthened the local tests for two unrelated businesses publishing identically named booking links. We also merged an option for staff to review requests on individual links. Self-service remains the default, and a request awaiting review does not itself reserve the slot. The next proof is still an ordinary owner configuring transactional email and a guest completing a free booking and receiving its confirmation. Neither the deployment receipt nor the local isolation tests prove that journey. (`asie-staging-admission-and-fixture`, `asie-two-account-isolation`)
+
+We also settled what happens when a booking succeeds but its email does not. The booking stays confirmed. The operator needs to know whether the message is held or its delivery is unknown, and recover the original message without creating a second booking or blindly resending. Those are now explicit acceptance criteria, not a claim that the customer-facing behavior is live.
+
+Publishing and customer operations. The sitemap workflow reached engineering closeout: an operator can see why a route was excluded, preview the complete XML, and verify the served revision after publication or a lost reply. Navigation gained a preview of the exact menu to be published and a way to verify undo. Form editors gained keyboard-friendly field reordering with a tested recovery path. Separately, the new retention dashboard lets operators compare cohorts, inspect monthly retention and see 12-month customer lifetime value. These changes merged; rollout remains a separate step. (TV732, TV777, TV698, UIAUD-013).
+
+Bounded experiments. A local browser-tool test let a visitor inspect published appointment terms and available times without giving the tool authority to book. A separate test-only payment pilot showed how a buyer could recover the original receipt after a lost reply. Neither opens production access. The useful distinction in both cases is between helping someone decide what to do and giving a tool authority to do it.
+
+<!-- accomplished-unit-ids: selection-0a1ab038dcddc179adf8dfe9ec0b008be2f464ab5d3012ab542d2f16a2db05ed -->
+<!-- SECTION: ACCOMPLISHED END -->
