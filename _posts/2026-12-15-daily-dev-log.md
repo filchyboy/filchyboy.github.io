@@ -43,10 +43,30 @@ I would keep installed release-selection enforcement and public-launch claims pa
 
 ## Update for 2026-12-15
 
-The staging candidate picked up two owner sign-in fixes: hiding setup details no longer hides the sign-in page, and a mistyped setup code no longer discards the setup key on reload. A candidate was promoted and approved for one release. That was progress toward staging, not a verified installation or booking.
+Reconstructed December 16 from the full December 15 Pacific-time merge record. Across the product and development-orchestrator repositories, 129 pull requests merged: 121 into the main development branch and eight into other branches. Two closed without merging. All 129 merges were in the product repository. These are measures of engineering activity, not counts of features shipped. The highlights below group related changes and distinguish merged work from what was observed in a running release.
 
-The Admin Shell migration checkpoint was integrated, matching all 132 current route patterns to tracking entries. The privacy-request timeline now distinguishes fulfilling a request from delivering the result. Development tooling also gained worktree-growth safeguards and isolated PHP static analysis from changes in the caller’s checkout.
+### Appointments and staging
 
-These are source-verified changes. The installed release, free booking and confirmation, and two-owner isolation still need separate evidence.
+The owner sign-in path now stays available even when setup details are hidden, and a mistyped setup code no longer discards the enrollment key on reload. The next staging candidate was selected and received signed approval for one release. The next verification can start from that exact candidate rather than repeating selection. We still need to see the app and worker serving it, verify each owner’s booking link with both accounts present, and follow a free booking through to the approved inbox. Booking confirmation, provider acceptance and arrival in the inbox are three different observations. (`asie-staging-admission-and-fixture`, `asie-two-account-isolation`)
+
+### Consent and customer follow-through
+
+Marketing withdrawal now reaches eligibility and delivery checks rather than relying on an older positive flag or a previously valid signup. The scoped tests reached a counting provider stand-in before withdrawal, refused the same recipient afterward and avoided another provider call on retry. Database contention was tested separately. The remaining proof is a matched hosted run: an eligible queued message reaches the approved inbox and a comparable withdrawn message never leaves the application. Topic preferences were also added; choosing a topic does not stand in for consent to send.
+
+For an overdue service intake, an operator can flag the case, a different manager can take ownership and approve the exact notice, and a signed-in customer can acknowledge it. Publication and acknowledgment are recorded separately. The public privacy-request timeline likewise distinguishes fulfilling a request from delivering the result. Both changes address a familiar failure: the business’s record can say work is complete while the customer’s last step is still outstanding.
+
+### Commerce, stock and billing
+
+The issued-invoice payment flow moved beyond card tokenization. It now covers selecting the invoice, paying it, and checking the outcome, with a recovery path when the result is uncertain. Checkout separately requires evidence of a decline before offering a fresh payment attempt. A timeout is not permission to charge again. Usage events now require a billing-account identity rather than substituting a user identity. Currency administration was corrected to show stored figures or explicitly say an operation is unavailable instead of returning invented results.
+
+The returns work now authorizes eligible items from delivered orders without implying the goods were received or money was refunded. Inventory gained controlled lot and serial receipt, quarantine and disposal, with a different manager reviewing the disposal proposal. Related changes covered stock reservation, independent review of exceptions and reconciliation across locations. Reserving, moving, receiving and disposing of stock no longer have to be inferred from the same status.
+
+### Publishing, events and operations
+
+A publishing administrator can preview a shared footer and publish the reviewed revision across one owned site without partially switching pages. A separate byline change lets the author consent to attribution on the exact post revision; it defaults off. Events added private attendee feedback with a minimum response threshold before aggregate results are released. That threshold does not make individual responses anonymous to administrators.
+
+The Admin Shell checkpoint integrated the current development work and matched 132 route patterns to 132 tracking rows. That resolves an inventory discrepancy; it does not pass all 132 routes in a deployed build. Installed checks and a rollback that preserves assignment history remain separate release work. PHP static analysis now isolates the revision under review, and worktree creation has new disk safeguards. These protections reduce avoidable disk pressure and make it clearer what was tested. They do not establish that existing output has been cleaned up or that a large local build is safe to restart.
+
+The most valuable next evidence is one installed appointment journey with an independently observed booking and inbox result, plus a hosted consent test that shows both what was sent and what was stopped.
 
 <!-- SECTION: ACCOMPLISHED END -->
