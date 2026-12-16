@@ -38,3 +38,15 @@ I would keep installed release-selection enforcement and public-launch claims pa
 <!-- plan-unit-ids: selection-618b809e86b8391ce62a57628e85d7e88fce9cace90f652e14a1cdf62cb02c4b -->
 <!-- SECTION: DAILY-PLAN END -->
 
+
+<!-- SECTION: ACCOMPLISHED START -->
+
+## Update for 2026-12-15
+
+The staging candidate picked up two owner sign-in fixes: hiding setup details no longer hides the sign-in page, and a mistyped setup code no longer discards the setup key on reload. A candidate was promoted and approved for one release. That was progress toward staging, not a verified installation or booking.
+
+The Admin Shell migration checkpoint was integrated, matching all 132 current route patterns to tracking entries. The privacy-request timeline now distinguishes fulfilling a request from delivering the result. Development tooling also gained worktree-growth safeguards and isolated PHP static analysis from changes in the caller’s checkout.
+
+These are source-verified changes. The installed release, free booking and confirmation, and two-owner isolation still need separate evidence.
+
+<!-- SECTION: ACCOMPLISHED END -->
