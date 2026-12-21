@@ -42,3 +42,51 @@ Keep broad launch and installed compliance acceptance parked. Notice now has exp
 <!-- plan-unit-ids: selection-cc54821e998487678bd6cd80816b8be38d3415914017f472c27e5c337de4e949 -->
 <!-- SECTION: DAILY-PLAN END -->
 
+
+<!-- SECTION: ACCOMPLISHED START -->
+<!-- publication-digest: 46a1e7c9615b02e9a59f82d213e59783ae97693ae02e9bf9882eeaf54a78602d -->
+<!-- publication-revision: 9950ace5478f452180e80954536549b5 -->
+<!-- accomplished-generated: 2026-12-21T13:42:09.118186+00:00 -->
+
+## Update for 2026-12-20
+
+Evidence captured on 2026-12-21 for this retrospective.
+
+### Scope and evidence
+
+The December 20 Pacific-time inventory contains 69 merged pull requests and one closed without merge across the two repositories checked. The application repository accounts for 64 merges and the closed item; the orchestration repository accounts for five merges. Forty merges went into develop, five into main, two into staging and 22 into other branches. Several were intermediate checkpoints for the same work, so these are activity counts rather than a count of shipped features. This account was reconstructed from the completed day’s records on December 21.
+
+### Admin dashboard integration
+
+The privacy category workspace moved into the actual admin dashboard layout, following the previous day’s styling repair. The broader remediation then loaded existing page routes for privacy and DSR, registry and governance, commerce and billing, customer operations, scheduling, integrations and analytics. Those pages had been built but their route files were not loaded. This is an integration correction, not a new implementation of every underlying product feature.
+
+Further work added the missing DSR operator, DSR export and FinOps pages, preserved the existing media destination and kept the cognitive workspace on its permission-aware exception. Other admin pages stopped using the customer layout, and billing configuration screens stopped extending a nonexistent layout. Source tests and static checks vary by slice: some final route tests, frontend builds and visual checks remain pending. The merged routing work should therefore be read as progress toward a consistent dashboard, not proof that every page is accepted on staging.
+
+### Capability governance
+
+Capability-governance work tightened current role-membership checks and added revocation coverage to the relevant page and owner flows. The change preserves separately permission-owned financial and transfer results rather than treating one role as universal authority. Its scope is those governance paths; it is not a whole-platform authorization closeout or an installed acceptance result.
+
+### Appointments and release preparation
+
+Staging work promoted application revisions, retained reviewed migration outputs from a passed rehearsal and recorded another candidate admission. A release preflight also stopped for insufficient guest space, prompting explicit records for proposed removal of older rollback copies while preserving the newest copy. Those records do not themselves delete anything, and a promotion or admission is not a deployment receipt. The ordinary owner email, free-booking confirmation and booking-link isolation observations remain open. (`asie-staging-admission-and-fixture`, `asie-booking-payment-confirmation`)
+
+### One-touch release foundations
+
+The one-touch release design advanced across both repositories. The orchestrator gained read-only environment checks and a dedicated release workspace. The application gained an upfront space plan across the release’s storage needs, maintenance-timer handling and an explicit old-image cleanup command. The space plan removes nothing, and the recorded checks do not establish a successful live run of the new path.
+
+A separate source change introduced the release-envelope record, verification and single-use binding, retaining immutable verified bytes so later callers cannot change what was covered. Nothing consumes that envelope yet; existing admissions and releases continue through their existing contracts. This is a foundation for reducing repeated coordination, with admission and grant integration still ahead, rather than completed unattended deployment.
+
+### Deployment and recovery qualification
+
+Deployment engineering also integrated offline writer and recovery work and extended the protected release fixtures. The retained exercises cover restart, interrupted SQL outcomes, recovery without repeating an uncertain write and additional cooperating service controls. Disposable databases and modeled authority remain part of their scope. Physical independence, production enrollment, complete installed writer coverage and the integrated acceptance cases remain unqualified. Intermediate feature-branch merges are checkpoints within this work, not separate live releases.
+
+### Focused application tests
+
+The focused test sweep repaired Affiliates token-API setup and application responses, with a recorded suite of 132 tests and three skips. COPPA changes updated authentication and tenant setup, then aligned the remaining fixtures with existing consent-preservation and redacted-response behavior. Email tests now establish the account before creating tenant-owned records. The latter authoring records report syntax checks and leave their full focused suites and static gates pending; their intended repairs are not presented as fresh passing results.
+
+### Orchestration reliability
+
+In orchestration maintenance, a versioned undefined-names check was added to the required CI profile, with a pinned tool and explicit acquisition-failure handling. Older profile versions remain intact. A separate stale-view integration test now derives its observation time from the launch heartbeat instead of a fixed calendar date; its 27-test integration module passed. These are bounded reliability improvements, not evidence that a release ran or that the complete application test baseline is green.
+
+<!-- accomplished-unit-ids: selection-ec249d6e89b54974d0da93bdeffa0fdb8843122feb33ce40b54d7f47a2effb7d -->
+<!-- SECTION: ACCOMPLISHED END -->
