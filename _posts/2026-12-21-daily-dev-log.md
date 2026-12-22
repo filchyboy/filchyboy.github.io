@@ -42,3 +42,55 @@ Keep broad launch, complete release automation and installed compliance acceptan
 <!-- plan-unit-ids: selection-4634efdbed723ffb3fe04187410fd72ff21ebb316edde039817a7c55f6caa695 -->
 <!-- SECTION: DAILY-PLAN END -->
 
+
+<!-- SECTION: ACCOMPLISHED START -->
+<!-- publication-digest: a98897b22e35ea098d13fcbf3c8afcdd89813e15295196c51a597be68d60ec05 -->
+<!-- publication-revision: 5fefc4ae91024f9bba010454c89e34c9 -->
+<!-- accomplished-generated: 2026-12-22T13:37:08.436283+00:00 -->
+
+## Update for 2026-12-21
+
+Evidence captured on 2026-12-22 for this retrospective.
+
+### Scope and evidence
+
+The December 21 Pacific-time inventory contains 34 merged pull requests and none closed without merge across the two repositories checked. The application repository accounts for 31 merges and the orchestration repository for three. Twenty-nine went into develop, three into main and two into other branches. Some merges were intermediate checkpoints for the same work, so these are activity counts rather than 34 shipped features. This account was reconstructed from the completed day’s records on December 22.
+
+### Operator tasks in the dashboard
+
+The admin migration moved beyond loading route files to preserving the tasks that had existed only in the old shell. Collision review pages now carry their date, severity and category filters and retry behavior into the dashboard pages. The COPPA dashboard gained a permission-gated, read-only jurisdiction-rules view. Those are specific operator capabilities, not a claim that a new compliance regime or a complete live journey was accepted.
+
+Billing report generation gained its own dashboard page, and the dashboard hub gained the existing real-time usage monitor. Affiliates gained conversion review, partner links and click-tracking tabs with per-tab loading and keyboard navigation. Location analytics gained filtered records, a jurisdiction breakdown and a per-user drilldown. These moves reuse existing product APIs and have focused page or component evidence; they are not proof of production rollout or newly observed customer use.
+
+Security operations also gained a dashboard page for its existing overview, response and semantic-defense panels. The page keeps its own admission boundary and the underlying APIs retain theirs. The recorded tests cover the page and component integration, including a current-permission correction, rather than certify the security posture of the whole application.
+
+### Old-shell retirement
+
+The cognitive workspace moved into the dashboard while preserving its existing readers, allowing the old shell gate to be retired. The build stopped producing the retired bundle, the host and admin builds dropped module federation, and the final source change removed the obsolete shell and pointed surface ownership at the Laravel pages. Focused route, accessibility, type and build results support that sequence. Remaining baseline test failures and the unrun observed build stay explicit; deleting old-shell tests is not a substitute for a deployed journey.
+
+### Release-envelope integration
+
+Release-envelope work progressed from a record and verifier into actual rehearsal and migration run-flow support. Admissions and grants accept the checked envelope, commands prepare and verify it, and both runners receive it. A follow-up carries checked build evidence into release admission, while the migration flow also binds the separately accepted rehearsal outputs. Local sandbox tests exercise the wired path; they do not establish an actual Mac mini or installed staging release through it.
+
+### Orchestration components
+
+The orchestration repository added scoped release authorization, a staging-promotion writer and a records pull-request writer, with readback to reconcile uncertain outcomes rather than repeat a write. The writer tests use controlled repositories and a simulated GitHub service. The procedure driver and top-level staging command are still outside the completed slice, so the component progress does not yet amount to a complete unattended release.
+
+### Staging-control qualification
+
+Staging-control work strengthened enrollment verification, helper checks, service identity and attempt binding, and private plan delivery. Retained offline exercises cover more of the intended release and recovery sequence, including holding uncertain outcomes for reconciliation. The provider, browser or transport models remain part of the evidence limits. Installed writer coverage and the integrated acceptance cases remain held; intermediate branch merges are development checkpoints within this effort.
+
+### Identity and contact proof
+
+Canonical User and CDP work added hermetic identity and contact journeys across two unrelated accounts, including account isolation and recovery. The focused SQLite proof suites and scoped static checks passed in the retained record. Persistent staging observation remains open because the target was unreachable. These are tested source results, not a live staging result, and they do not close the separate booking-link isolation scenario.
+
+### Python qualification and remaining limits
+
+Python coverage remediation gained Linux image receipts for the embedding, worker, frozen, socket and privacy-native profiles. Invalid or incomplete lint and coverage reports now withhold success and preserve the previous valid baseline. The separate remediation plan was archived and its operating contract moved into the maintained guide. Baseline approval, production observation and named operations or recovery deficits remain withheld; that archival is not a declaration that every runtime or the reporting pipeline is complete.
+
+### Appointment evidence still required
+
+For the appointment wedge, the new release tooling and identity proof reduce specific engineering gaps, but the ordinary owner email setup, free booking and confirmation, booking-link isolation, lifecycle and recovery observations still need their own current evidence. The period’s source changes do not replace the release owner’s serving receipt or an observed guest outcome. That remains the next useful acceptance checkpoint. (`asie-staging-admission-and-fixture`, `asie-booking-payment-confirmation`, `asie-two-account-isolation`)
+
+<!-- accomplished-unit-ids: selection-b5a59f34ca8d6378fcbc3db627208ce89d21b57eaa2c9fe190d0616c6f05a38e -->
+<!-- SECTION: ACCOMPLISHED END -->
