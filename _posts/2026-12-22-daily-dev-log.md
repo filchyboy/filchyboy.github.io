@@ -42,3 +42,55 @@ Keep broad launch, unattended release acceptance and installed compliance closeo
 <!-- plan-unit-ids: selection-a1b594ede292c206a7d69eb2bc27915d6880f8c1f9038c72289801a7c29ca543 -->
 <!-- SECTION: DAILY-PLAN END -->
 
+
+<!-- SECTION: ACCOMPLISHED START -->
+<!-- publication-digest: 5fb2c382b6d16a4e49508945e805f1164d655ea4fcb6a0eb9e02bb41f72980f1 -->
+<!-- publication-revision: 85fe876bce304c7790c6f6b54a865e9b -->
+<!-- accomplished-generated: 2026-12-23T13:35:40.641059+00:00 -->
+
+## Update for 2026-12-22
+
+Evidence captured on 2026-12-23 for this retrospective.
+
+### Scope and evidence
+
+The December 22 Pacific-time inventory contains 34 merged pull requests and none closed without merge across the two repositories checked. The application repository accounts for 29 merges and the orchestration repository for five. Twenty-six went into develop, five into main and three into other branches. Several were checkpoints for the same work, so these are activity counts rather than 34 shipped features. This account was reconstructed from the completed day’s records on December 23.
+
+### Appointment progress and its gate
+
+Appointment work added local verified-page tools that keep holding a slot distinct from confirming it. Free confirmation resumes the held workflow, while paid confirmation returns to visible checkout rather than collecting a card in the tool. Focused backend, frontend and accessibility tests cover the local contract and retry boundaries. Native, staging and production observation remain open, so this does not establish a completed ordinary guest booking.
+
+The prospect checkpoint was refreshed against current source and the self-service and staff-review booking modes. It still records all seven items as planned, no qualified participant and no reviewed integrated staging receipt. The booking-link staging probe is drafted rather than run. This is useful planning and source reconciliation; it does not constitute buyer qualification, a session, or evidence of willingness to pay and support burden. (`appointment-qualified-prospect-proof-01`, `appointment-qualified-prospect-proof-02`, `asie-reviewed-receipt-closeout`)
+
+### Support journeys and ownership
+
+Support gained fuller mounted journeys for both sides of a request. Staff can create and work the queue, assign or resolve a ticket, publish replies and handle stored attachments; customers can create, view and reply to their own requests and reopen them. Published replies appear as plain conversation text, while internal notes remain hidden. Tests cover account isolation, retries and stale loads, but the browser journey and canary or production observation remain deferred.
+
+Attachment work added the upload, verification, scan, visibility, withdrawal and retention lifecycle rather than treating a stored file as automatically public. Separate Case/Ticket ownership work preserves historical ticket identity and routes adopted lifecycle changes through the owning module, with retry-safe evidence. These are implemented and focused-tested contracts. Attachment canary evidence, operational observation and the named database lock-wait proof remain separate unfinished work.
+
+### Dashboard and operator workflows
+
+Media Library and Service Hub gained their remaining canonical dashboard serving paths, including account-isolation and stale-request coverage. The admin-shell plan still keeps owner, installed, manual and rollback acceptance open. Separately, the Domain Migration Console gained a tenant-scoped draft-create journey, owned-domain labels and rejection/retry evidence. Its tested development package was archived with staging and production observation deferred; that is not a claim that a live domain migration occurred.
+
+### Pricing and governance proof
+
+Economic model work added same-key account-isolation and retry proof for the existing operator workspace, plus database receipt ownership constraints. The tenant pricing panel gained clearer version/status presentation and consistent paging, refresh and retry behavior. The separate development plans were archived with rollout and operational observation deferred. Capability-governance closeout also recorded passing merged-develop regressions while keeping production follow-through and the native cohort open.
+
+### Honest consent and operational results
+
+Consent work now requires an explicit reviewed notice reference and routes profile changes through the owning profile module. Age screening and contact confirmation are kept distinct from verified age or guardian consent, and unfinished data-permission operations remain unavailable pending their proper flow. Billing operations likewise distinguish stored results from unavailable functions. These source changes make the evidence limits explicit; they are not a legal-compliance certification or proof of a complete consent journey.
+
+### Release orchestration
+
+The orchestration repository added a bounded procedure runner, a deployment observation record and the first two staging-prepare phases. Follow-up checks prevent an active or half-reported run from looking settled. The procedure also gained a post-release records export, but the later orchestrator records integration still needs its path contract reconciled. Restricted guest checks and local runtime holds remain in force. This is progress toward coordinated release, not a completed unattended deployment.
+
+### Protected staging rehearsal
+
+Staging engineering prepared a protected candidate and its bounded admission, connected registration and process checks, and rehearsed replacement and rollback across five roles. The offline sequence checked worker commands, scheduler ticks and application assets against the retained image evidence. It used isolated Docker, modeled broker behavior and intercepted scheduled work. Installed traffic, SQL and integrated acceptance remain unqualified; a candidate build, admission or successful offline rollback is not the current serving release receipt.
+
+### Validation and follow-through
+
+Validation follow-through remained explicit. The User/CDP proof package was archived after registering its persistent staging observation as deferred, preserving the hermetic evidence level. A new active Python baseline plan records the prerequisites and blocks collection or approval until the relevant start decision. Generated test configuration was aligned with its intended review profile, and grouped Composer and frontend dependency updates merged. Those changes are not a fresh combined-suite, baseline or production-compatibility pass.
+
+<!-- accomplished-unit-ids: selection-ada8f527dc7f48ea7dd964fdf1f7adda6f4026959c32dc5dfed9d87fa3d4df51 -->
+<!-- SECTION: ACCOMPLISHED END -->
