@@ -42,3 +42,49 @@ Keep broad launch, buyer-proof completion and installed staging-control acceptan
 <!-- plan-unit-ids: selection-f22e90d11a401ad91484bc3138e131f5df84da08e46463417632d75c7469c08b -->
 <!-- SECTION: DAILY-PLAN END -->
 
+
+<!-- SECTION: ACCOMPLISHED START -->
+<!-- publication-digest: 4a34cd837534a2dbe5ebc68390d1ab18150bf2811b5394982f59009c79ca2948 -->
+<!-- publication-revision: 705c3c6e02e54f918635a95b17a6e695 -->
+<!-- accomplished-generated: 2026-12-24T13:38:41.171204+00:00 -->
+
+## Update for 2026-12-23
+
+Evidence captured on 2026-12-24 for this retrospective.
+
+### Scope and evidence
+
+The December 23 Pacific-time inventory contains 39 merged pull requests and none closed without merge across the two repositories checked. Thirty-five merges belong to the application repository and four to release orchestration. Thirty-two went into develop, four into main and three into other branches. Several were intermediate checkpoints for the same work, so this is a measure of activity rather than 39 shipped features. This account was reconstructed on December 24 from the completed day’s records.
+
+### Support requests and recovery
+
+Support intake gained a stable requester receipt and access to the same request after creation or retry. A delayed acknowledgement leaves the committed ticket readable instead of implying that creation failed. Attachment references are checked against the requester before admission, and new intake can be paused while existing history remains readable. Focused backend, frontend and accessibility tests support the implemented flow; the browser walkthrough, canary and production observation remain separate work.
+
+Staff replies now have a review tied to the exact content revision and a durable delivery intent. Editing approved text requires another review, private notes remain internal, and a reply with an unknown delivery outcome is not blindly sent again. Portal publication can succeed independently of email delivery. Focused tests cover these contracts, while the reply package still defers supported database contention, canary and production observation.
+
+Case lifecycle work added locked transitions, current-authority checks and history committed with the state change. Delayed commands can be rejected against the expected revision, and a retry after a downstream failure recovers the original result rather than creating another ticket or event. This package includes focused SQLite and MySQL two-connection concurrency evidence and was archived with canary observation still deferred. Its database result should not be borrowed as proof for every other support path.
+
+### Release execution and visibility
+
+Release orchestration gained the execution phase of the staging runner, connecting promotion, candidate build, rehearsal, migration, records and deployment observation. Follow-ups added only the disk removals already admitted for the release, another space check before promotion and early readiness checks before signing and before execution. An uncertain cleanup is held rather than automatically repeated. The procedure and orchestrator sides both advanced in source; this does not establish that an unattended staging release completed.
+
+The release console’s first step now records each prepare or run action and its outcome, retaining a reference to captured output when that evidence is available. A cut-off action can remain visibly running, and failure to retain the initial record prevents it from starting. Read-only history makes terminal work available for the later console to display. The reported full suite passed with eight skips; this is tested action-history plumbing, not a completed console interface or a new deployment receipt.
+
+### Protected staging qualification
+
+Protected staging work connected first-install and rollback logic, process observation, paired-supervisor checks and replacement packaging. Isolated PHP-FPM and MySQL rehearsals exercised the handoff in progressively broader layouts. Runtime successors were separately registered on hold, and installed readback verified a disabled registration bundle on both guests. Boot-successor and history checks also gained focused tests. None of that activated services. The integration fixtures still model parts of ownership and launch, so these checkpoints do not prove the ordinary owner booking cycle or installed protected-release acceptance.
+
+Relay work added disposable upgrade and rollback cycles with independent management checks. Three native guest cycles passed in the bounded rehearsal, while an earlier shared-process stress failure remains unresolved. Real installed application recovery and live activation still require separate qualification. A new attended shutdown-and-restart runbook likewise has offline helper tests only; it neither executes a shutdown nor establishes the cause of the earlier host incident.
+
+### Billing and correctness follow-through
+
+Staging billing routing now selects the intended database maintenance worker for new priority work, leaving existing Redis jobs untouched. Focused checks and a separate MySQL rehearsal support the change, but ten static-analysis findings matching the parent remain unresolved. No backlog processing or deployment was tested, and the maintenance worker’s capacity remains shared. That is a useful routing correction with a visible validation gap, rather than proof of live billing throughput.
+
+A focused regression sweep corrected tax and dynamic-price handling of invalid monetary inputs, normalized imported product tags and rejected blank import mappings. It also tightened semantic version ordering, runtime identity validation, email-log normalization and the evidence needed to serve a published policy. These are bounded source fixes with focused regression results, not a fresh combined-suite or rollout pass. Pricing and tax container-audit regeneration remained unavailable in the reported checks.
+
+### Remaining validation and the wedge
+
+The React Doctor follow-up merged successive application and accessibility cleanups and refreshed the remaining-work inventory. Its latest recorded root scan is still 80 out of 100, with four frozen-snapshot errors and 1,770 warnings; sibling targets are unmet and dead-code analysis timed out. The plan remains open. The Appointment and prospect gates likewise remain open: none of the day’s release, support or cleanup merges supplies the reviewed owner email, free-booking, isolation and recovery receipt or consented buyer proof. (`asie-reviewed-receipt-closeout`, `appointment-qualified-prospect-proof-02`)
+
+<!-- accomplished-unit-ids: selection-d2c3d3a76b4dafead9f28e4ad44e2c1c5926d6ee3d2dc7c2ea4e3587def3a6e7 -->
+<!-- SECTION: ACCOMPLISHED END -->
